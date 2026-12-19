@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Margins — Story in the Scroll Window</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a class="navbar__logo" href="#">MARGINS<span class="dot">.</span></a>
+      <span class="navbar__meta" id="articleCategory">Archive</span>
+    </div>
+  </nav>
+
+  <header class="hero-header">
+    <div class="container">
+      <div class="badge" id="articleTag">Loading...</div>
+      <h1 class="hero-header__title" id="articleTitle"></h1>
+      <p class="hero-header__lead" id="articleLead"></p>
+      <div class="author-bar">
+        <div class="author-bar__avatar" aria-hidden="true">M</div>
+        <div>
+          <div class="author-bar__name" id="articleSource"></div>
+          <div class="author-bar__date" id="articleReadTime"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="content-section">
+      <div class="container" id="articlePartOne"></div>
+    </article>
+
+    <section id="adSlotMid" class="ad-slot ad-slot--loading" data-slot="mid-article" aria-label="Advertisement"></section>
+
+    <article class="content-section">
+      <div class="container" id="articlePartTwo"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Margins • Experiment with a scroll window and local background</p>
+    </div>
+  </footer>
+
+  <script src="article.js?v=2"></script>
+  <script src="ads.js?v=2"></script>
+</body>
+</html>
